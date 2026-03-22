@@ -1,0 +1,32 @@
+body {
+	background-color: rgb(230, 230, 230 );
+	color: rgb(30, 30, 30 );
+	font-family: Courier;
+} 
+
+h1 {
+
+	color: forestgreen;
+	font-family: Helvetica;
+	font-weight: 800;
+	letter-spacing: 10px;
+	font-size: 32px;
+	text-transform: uppercase;
+
+} 
+
+div{
+	background: white;
+	border: 2px solid black;
+	margin: 10px;
+
+} 
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.container {
+  width: 700px; /* set the width of your container */
+  margin: 40px auto; /* set margins: top/bottom: 40px; left/right: automatic */
+}
